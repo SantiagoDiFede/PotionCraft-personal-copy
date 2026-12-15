@@ -32,4 +32,4 @@ def delete_potion(potion_id):
     return "", 204
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=80)
+    app.run(host="0.0.0.0", port=8000)
