@@ -17,8 +17,8 @@ jobs:
         include:
           - name: api
             context: ./api
-          - name: web
-            context: ./web
+          - name: frontend
+            context: ./frontend
 
     steps:
       - name: Checkout
