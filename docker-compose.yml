@@ -4,8 +4,8 @@ services:
     ports:
       - "8000:8000"
 
-  web:
-    build: ./web
+  frontend:
+    build: ./frontend
     ports:
       - "8080:80"
     depends_on:
